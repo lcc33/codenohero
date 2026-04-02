@@ -26,13 +26,13 @@ export default function LessonPage() {
   return (
     <div className="min-h-screen pt-16" style={{ background: '#F0EBD8' }}>
 
-      {/* Header */}
+
       <div
         className="border-b-2"
         style={{ borderColor: '#1A1208', background: '#F0EBD8' }}
       >
         <div className="max-w-6xl mx-auto px-5 md:px-8 py-8">
-          {/* Breadcrumb */}
+
           <div className="flex items-center gap-2 text-xs font-mono mb-4" style={{ color: '#888' }}>
             <Link to="/" className="hover:text-ink transition-colors" style={{ color: '#888' }}>
               HOME
